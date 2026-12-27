@@ -1,4 +1,4 @@
-# Junior Information Security Portfolio
+# Information Security Portfolio
 
 Practical Information Security portfolio for Fintech and B2B SaaS, built around a 20-week core study plan and a post-offer backlog. The portfolio covers GRC (Governance, Risk, and Compliance), IAM (Identity and Access Management), SaaS Security, AI Governance, and hands-on triage.
 
