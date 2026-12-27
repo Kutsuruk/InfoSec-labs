@@ -6,7 +6,7 @@ Practical Information Security portfolio for Fintech and B2B SaaS, built around 
 
 ## Profile & Background
 
-- **Target role:** Junior Information Security, Corporate Security, or GRC & IAM
+- **Target role:** Information Security, Corporate Security, or GRC & IAM
 - **Sector focus:** Fintech and B2B SaaS (Business-to-Business Software as a Service)
 - **Standards focus:** ISO 27001, SOC 2, PCI DSS, GDPR, ISO/IEC 27701, DORA, and NIST
 - **Prior background:** QA (Quality Assurance) / testing, including defect triage, evidence-backed reporting, SOPs (Standard Operating Procedures), and verification
